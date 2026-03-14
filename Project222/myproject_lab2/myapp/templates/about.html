@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+<title>Gallery</title>
+{% endblock %}
+
+{% block content %}
+
+<div class="container mt-4">
+
+    <!-- รูปใหญ่ด้านบน -->
+    <div class="mb-4">
+        <img src="{% static 'image/87ab33ae-8dca-487d-ac86-779086de65e0.jpg' %}"
+        class="img-fluid rounded w-100"
+        style="height:350px; object-fit:cover;">
+    </div>
+
+    <!-- หัวข้อ -->
+    <h2 class="text-center mb-4">ภาพกิจกรรม</h2>
+
+    <!-- Gallery -->
+    <div class="row g-3">
+
+        <div class="col-md-4">
+            <img src="{% static 'image/14180.jpg' %}"
+            class="img-fluid rounded w-100"
+            style="height:200px; object-fit:cover;">
+        </div>
+
+        <div class="col-md-4">
+            <img src="{% static 'image/19173260-Depositphotos_50933961_xl-2015-1498571661-1000-ab7800efb7-1517239735.jpg' %}"
+            class="img-fluid rounded w-100"
+            style="height:200px; object-fit:cover;">
+        </div>
+
+        <div class="col-md-4">
+            <img src="{% static 'image/13076263025_237991e798_b.jpg' %}"
+            class="img-fluid rounded w-100"
+            style="height:200px; object-fit:cover;">
+        </div>
+
+        <div class="col-md-4">
+            <img src="{% static 'image/รูปทะเลสวย-6.jpg' %}"
+            class="img-fluid rounded w-100"
+            style="height:200px; object-fit:cover;">
+        </div>
+
+        <div class="col-md-4">
+            <img src="{% static 'image/manset-247.jpg' %}"
+            class="img-fluid rounded w-100"
+            style="height:200px; object-fit:cover;">
+        </div>
+
+        <div class="col-md-4">
+            <img src="{% static 'image/32bdfd796f3259e55f833b879c74299303d41842.jpg' %}"
+            class="img-fluid rounded w-100"
+            style="height:200px; object-fit:cover;">
+        </div>
+
+        <div class="col-md-4">
+            <img src="{% static 'image/5966.jpg' %}"
+            class="img-fluid rounded w-100"
+            style="height:200px; object-fit:cover;">
+        </div>
+
+        <div class="col-md-4">
+            <img src="{% static 'image/Dtbezn3nNUxytg04aveWoepodnwuliOMyHRAfwOCZ3tpDh.jpg' %}"
+            class="img-fluid rounded w-100"
+            style="height:200px; object-fit:cover;">
+        </div>
+
+        <div class="col-md-4">
+            <img src="{% static 'image/Phu-Tub-Berk-Viewpoint-1000x650.jpg' %}"
+            class="img-fluid rounded w-100"
+            style="height:200px; object-fit:cover;">
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Footer -->
+<div class="bg-dark text-white text-center mt-4 p-2">
+    © 2024 ICT12367 SPU | Information Technology
+</div>
+
+{% endblock %}
